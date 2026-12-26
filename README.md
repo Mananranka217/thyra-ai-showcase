@@ -4,9 +4,9 @@
 
 > 🚧 **Still in development.** This is a working prototype. No hotel uses it yet. This page shows what it does; the code is private.
 
-[![Play the walkthrough video](media/video.jpg)](media/thyra-ai-walkthrough.mp4)
+[![Get the walkthrough video](media/video.jpg)](https://github.com/Mananranka217/thyra-ai-showcase/raw/main/media/thyra-ai-walkthrough.mp4)
 
-**[Watch the 3-minute walkthrough](media/thyra-ai-walkthrough.mp4)**, with a voice and captions. If it doesn't play, use the download button on that page.
+**[Download the 3-minute walkthrough](https://github.com/Mananranka217/thyra-ai-showcase/raw/main/media/thyra-ai-walkthrough.mp4)** (8 MB), with a voice and captions.
 
 The hotel, guests and numbers here are made up, and the AI's replies in the video are scripted. Prices, rooms and bookings come from the working app.
 
