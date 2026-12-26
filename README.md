@@ -31,7 +31,10 @@ Made by **Manan Ranka** · [LinkedIn](https://www.linkedin.com/in/mananranka/)
 - **Discounts for paying upfront**, to reduce cancellations
 - **Staff access**, so each person sees only what their job needs
 - **Follow-ups, offers, refunds and GST invoices**
-- **All branches on one screen**
+- **Hotel numbers:** occupancy, average room price (ADR) and RevPAR, for the whole hotel and for the part Thyra AI booked
+- **Lost bookings:** who asked and did not book, why, and what it was worth
+- **Targets** for a month, quarter or year, and the commission saved on bookings made in chat
+- **All branches on one screen**, with the hotels compared side by side
 
 ## How it works
 
@@ -61,6 +64,22 @@ The AI never makes up a price. Rooms and prices come from the hotel's own rules,
 
 ![Bookings screen with requests and rooms left](media/bookings.png)
 
+**Hotel numbers**
+
+![Occupancy, average room price, RevPAR and income, with a table by who booked](media/hotel-numbers.png)
+
+**Lost bookings, and why**
+
+![People who asked but did not book, by reason](media/lost-bookings.png)
+
+**Which coming nights are filling**
+
+![The next nights with rooms booked and added in the last week](media/filling-up.png)
+
+**Targets**
+
+![Progress on monthly, quarterly and yearly targets](media/targets.png)
+
 **Demand forecast and suggested prices**
 
 ![Forecast chart and suggested prices](media/prices.png)
@@ -69,9 +88,9 @@ The AI never makes up a price. Rooms and prices come from the hotel's own rules,
 
 ![Staff screen with a custom account being added](media/access.png)
 
-**All branches**
+**All branches, side by side**
 
-![Overview of bookings and chats across branches](media/overview.png)
+![Overview of bookings and chats, and a comparison of the hotels](media/overview.png)
 
 **Website**
 
@@ -82,6 +101,7 @@ The AI never makes up a price. Rooms and prices come from the hotel's own rules,
 | Part | Status |
 | --- | --- |
 | Bookings, prices, bargaining, groups, visits, staff access | Built and tested with made-up data |
+| Hotel numbers, lost bookings, targets | Built and tested with made-up data |
 | Website chat | Working |
 | Demand forecast | Tried on public booking records of two real hotels |
 | Payments | Working in test mode |
