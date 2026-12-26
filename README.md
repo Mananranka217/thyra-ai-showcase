@@ -10,6 +10,8 @@
 
 The hotel, guests and numbers here are made up, and the AI's replies in the video are scripted. Prices, rooms and bookings come from the working app.
 
+Made by **Manan Ranka** · [LinkedIn](https://www.linkedin.com/in/mananranka/)
+
 ## What it does
 
 **For guests**
@@ -95,7 +97,7 @@ The AI never makes up a price. Rooms and prices come from the hotel's own rules,
 
 ## Feedback
 
-What would you add? What would stop you from using it? Please [open an issue](../../issues).
+What would you add? What would stop you from using it? [Open an issue](../../issues), or message me on [LinkedIn](https://www.linkedin.com/in/mananranka/).
 
 Built with React, TypeScript and JavaScript.
 
